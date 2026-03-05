@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Master Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Landing Page -->
+<div id="landing-page" class="landing">
+  <h1>Quiz Master Pro</h1>
+  <p>Test your knowledge across multiple categories and challenge yourself!</p>
+  <button onclick="showCategorySelection()">Start Quiz</button>
+</div>
+
+<!-- Category Selection -->
+<div id="category-selection" class="hidden container">
+  <h2>Select Category</h2>
+  <div class="categories">
+    <div class="category-card" onclick="startQuiz('software')">
+      <img src="soft.png" alt="Software" />
+      <h3>Software</h3>
+    </div>
+    <div class="category-card" onclick="startQuiz('tourism')">
+      <img src="tou.png" alt="Tourism" />
+      <h3>Tourism</h3>
+    </div>
+    <div class="category-card" onclick="startQuiz('automobile')">
+      <img src="auto.png" alt="Automobile" />
+      <h3>Automobile</h3>
+    </div>
+    <div class="category-card" onclick="startQuiz('general')">
+      <img src="image.png" alt="General Knowledge" />
+      <h3>General Knowledge</h3>
+    </div>
+  </div>
+</div>
+
+<!-- Quiz Box -->
+<div id="quiz-box" class="hidden container">
+  <div class="progress-container">
+    <div id="progress-bar"></div>
+  </div>
+  <p class="timer">Time left: <span id="time">10</span>s</p>
+  <h2 id="question"></h2>
+  <div id="answers"></div>
+  <button id="nextBtn" onclick="nextQuestion()">Next</button>
+</div>
+
+<!-- Result Box -->
+<div id="result-box" class="hidden container">
+  <h2>Quiz Completed 🎉</h2>
+  <p id="score"></p>
+  <button onclick="restartQuiz()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
